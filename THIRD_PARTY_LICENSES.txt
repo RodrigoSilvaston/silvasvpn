@@ -1,0 +1,16 @@
+Third-Party Licenses
+====================
+
+1. OpenRad (Protocol Engine & Linux TAP Core)
+   Source: https://github.com/gringoestrangeiro/openrad
+   License: MIT License
+   Copyright (c) 2026 estrangeiro
+   Copyright (c) 2026 asimplestray
+
+2. Noto Sans Font
+   License: SIL Open Font License 1.1 (OFL-1.1)
+   Copyright (c) Google LLC
+
+3. egui / eframe
+   Source: https://github.com/emilk/egui
+   License: MIT OR Apache-2.0
